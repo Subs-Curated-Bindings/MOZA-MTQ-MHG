@@ -1,3 +1,4 @@
 # Affinity transient lock files (created while a doc is open)
 *~lock~
 *.af~lock~
+MOZA-MTQ-MHG.code-workspace
