@@ -1,0 +1,2 @@
+{"why": "Refuel is the third operator mode; NXT 69cd50c put it beside set mining + set salvage.",
+ "edits": [{"op": "set", "map": "seat_general", "action": "v_set_refuel_mode", "input": "js1_button126"}]}

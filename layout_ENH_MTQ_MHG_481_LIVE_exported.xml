@@ -67,6 +67,9 @@
   <action name="v_set_mining_mode">
    <rebind input="js1_button126"/>
   </action>
+  <action name="v_set_refuel_mode">
+   <rebind input="js1_button126"/>
+  </action>
   <action name="v_set_salvage_mode">
    <rebind input="js1_button126"/>
   </action>
