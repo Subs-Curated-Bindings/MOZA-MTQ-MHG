@@ -1,0 +1,3 @@
+{"why": "R-TGT = NXT R-A4; NXT has pin (tap) + unpin (hold) on R-A4.press-in [M]. js2_button71 was free.",
+ "edits": [{"op": "set", "map": "spaceship_targeting", "action": "v_target_pin_selected", "input": "js2_button71"},
+           {"op": "set", "map": "spaceship_targeting", "action": "v_target_unpin_selected_hold", "input": "js2_button71"}]}
