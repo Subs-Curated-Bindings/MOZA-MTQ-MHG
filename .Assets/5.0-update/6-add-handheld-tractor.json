@@ -1,0 +1,3 @@
+{"why": "Handheld tractor distance is on NXT/GF/SOL-R; T-E2 already does the ship tractor distance in the same directions.",
+ "edits": [{"op": "set", "map": "tractor_beam", "action": "tractor_beam_decrease_distance", "input": "js1_button14"},
+           {"op": "set", "map": "tractor_beam", "action": "tractor_beam_increase_distance", "input": "js1_button15"}]}

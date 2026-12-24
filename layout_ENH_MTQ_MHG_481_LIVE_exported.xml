@@ -1013,10 +1013,10 @@
  </actionmap>
  <actionmap name="tractor_beam">
   <action name="tractor_beam_decrease_distance">
-   <rebind input="js1_ "/>
+   <rebind input="js1_button14"/>
   </action>
   <action name="tractor_beam_increase_distance">
-   <rebind input="js1_ "/>
+   <rebind input="js1_button15"/>
   </action>
  </actionmap>
  <actionmap name="zero_gravity_eva">
