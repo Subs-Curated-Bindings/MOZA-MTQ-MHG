@@ -44,6 +44,7 @@ Charts: `E:\06. Dev Projects\.recycle\2026-12-24\moza-5.0\` (A = live 4.8.1, B =
 
 ## Not done yet (at release)
 
+- SC FFB (agreed with the SC FFB session 2026-12-24): link it, don't bundle it. The zip gets an `SC FFB - Force Feedback for the AB6.url` shortcut to its latest release. The README gets a Force feedback section: SC FFB's "What you need" text, "start MOZA Cockpit before SC FFB", and "pick the Curated Bindings MOZA preset under Flight inputs". SC FFB's 5.0 release goes out first or the same day. Sub's tuned strengths are already the app defaults, so there is no settings file.
 - Rebadge 481 to 5.0 and the JG release badge; zip; GitHub release.
 - The site's Binding Database still holds 4.10.3. Labels still resolve, but the 5.0 seed is a separate patch-day job.
 - NXT, GF, SOL-R and VMAX also bind doors, door locks and port locks in the old maps. They need the same fix.
