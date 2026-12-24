@@ -117,16 +117,16 @@
    <rebind input="js2_button116"/>
   </action>
   <action name="v_mfd_movement_down_long">
-   <rebind input="js2_ "/>
+   <rebind input="js2_button74"/>
   </action>
   <action name="v_mfd_movement_left_long">
-   <rebind input="js2_ "/>
+   <rebind input="js2_button75"/>
   </action>
   <action name="v_mfd_movement_right_long">
-   <rebind input="js2_ "/>
+   <rebind input="js2_button73"/>
   </action>
   <action name="v_mfd_movement_up_long">
-   <rebind input="js2_ "/>
+   <rebind input="js2_button72"/>
   </action>
   <action name="v_mfd_quick_action_repair_all">
    <rebind input="js2_button5"/>

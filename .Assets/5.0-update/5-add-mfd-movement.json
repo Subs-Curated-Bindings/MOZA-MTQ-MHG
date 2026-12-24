@@ -1,0 +1,5 @@
+{"why": "MFD movement exists on NXT/VMAX/SOL-R; MOZA had none. R-DATA [M] was entirely free. Hat choice is a guess.",
+ "edits": [{"op": "set", "map": "vehicle_mfd", "action": "v_mfd_movement_up_long",    "input": "js2_button72"},
+           {"op": "set", "map": "vehicle_mfd", "action": "v_mfd_movement_right_long", "input": "js2_button73"},
+           {"op": "set", "map": "vehicle_mfd", "action": "v_mfd_movement_down_long",  "input": "js2_button74"},
+           {"op": "set", "map": "vehicle_mfd", "action": "v_mfd_movement_left_long",  "input": "js2_button75"}]}
