@@ -1,0 +1,2 @@
+{"why": "3 of 4 other packs have v_salvage_toggle_fire_focused on main trigger stage 1 with the same fire set.",
+ "edits": [{"op": "set", "map": "spaceship_salvage", "action": "v_salvage_toggle_fire_focused", "input": "js2_button1"}]}
