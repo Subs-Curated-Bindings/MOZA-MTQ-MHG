@@ -1,0 +1,6 @@
+{"why": "SC 5.0 moved the door/lock/port actions from spaceship_general + vehicle_general to seat_general. The old entries no longer match any action, so the T-A1/T-A2/T-A3 buttons stopped working for these. Same buttons, new actionmap.",
+ "edits": [
+  {"op": "move", "action": "v_toggle_all_doors",     "from": ["spaceship_general", "vehicle_general"], "to": "seat_general"},
+  {"op": "move", "action": "v_toggle_all_doorlocks", "from": ["spaceship_general", "vehicle_general"], "to": "seat_general"},
+  {"op": "move", "action": "v_toggle_all_portlocks", "from": ["spaceship_general", "vehicle_general"], "to": "seat_general"}
+ ]}

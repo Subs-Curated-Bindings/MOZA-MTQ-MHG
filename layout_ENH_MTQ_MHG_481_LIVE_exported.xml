@@ -70,6 +70,15 @@
   <action name="v_set_salvage_mode">
    <rebind input="js1_button126"/>
   </action>
+  <action name="v_toggle_all_doorlocks">
+   <rebind input="js1_button2"/>
+  </action>
+  <action name="v_toggle_all_doors">
+   <rebind input="js1_button1"/>
+  </action>
+  <action name="v_toggle_all_portlocks">
+   <rebind input="js1_button3"/>
+  </action>
   <action name="v_toggle_missile_mode">
    <rebind input="js2_button2"/>
   </action>
@@ -89,15 +98,6 @@
   </action>
   <action name="v_self_destruct">
    <rebind input="js2_ "/>
-  </action>
-  <action name="v_toggle_all_doorlocks">
-   <rebind input="js1_button2"/>
-  </action>
-  <action name="v_toggle_all_doors">
-   <rebind input="js1_button1"/>
-  </action>
-  <action name="v_toggle_all_portlocks">
-   <rebind input="js1_button3"/>
   </action>
  </actionmap>
  <actionmap name="vehicle_mfd">
@@ -1101,15 +1101,6 @@
   </action>
   <action name="v_starmap">
    <rebind input="js2_ "/>
-  </action>
-  <action name="v_toggle_all_doorlocks">
-   <rebind input="js1_button2"/>
-  </action>
-  <action name="v_toggle_all_doors">
-   <rebind input="js1_button1"/>
-  </action>
-  <action name="v_toggle_all_portlocks">
-   <rebind input="js1_button3"/>
   </action>
   <action name="v_view_cycle_fwd">
    <rebind input="js1_button56"/>
